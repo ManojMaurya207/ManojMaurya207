@@ -1,6 +1,6 @@
 <!-- Animated header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Manoj%20Mourya&fontSize=62&fontAlignY=36&desc=iOS%20%26%20Android%20Developer&descAlignY=58&descSize=22" alt="Header" />
+  <img src="./assets/header.svg" alt="Manoj Mourya, iOS and Android Developer" width="100%" />
 </div>
 
 <!-- Typing animation -->
@@ -136,11 +136,7 @@ CGPA **9.67 / 10** · July 2022 – April 2025
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ManojMaurya207&theme=darkhub&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ManojMaurya207&theme=react-dark&hide_border=true&area=true" alt="Activity graph" />
+  <img src="https://ghchart.rshah.org/7c3aed/ManojMaurya207" alt="Contribution calendar" width="90%" />
 </div>
 
 ### 🐍 Contribution Snake
@@ -176,5 +172,5 @@ CGPA **9.67 / 10** · July 2022 – April 2025
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer" />
+  <img src="./assets/footer.svg" alt="Footer" width="100%" />
 </div>
